@@ -1,0 +1,146 @@
+.home-screen {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.title {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.settings-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.settings-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.app-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  min-height: 140px;
+}
+
+.app-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.app-card:active {
+  transform: translateY(-2px);
+}
+
+.app-icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.app-name {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  word-wrap: break-word;
+  max-width: 100%;
+}
+
+.loading-message,
+.error-message {
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  margin-top: 100px;
+  padding: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  color: white;
+  margin-top: 100px;
+}
+
+.empty-state p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.add-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.add-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .apps-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .app-card {
+    min-height: 120px;
+    padding: 15px;
+  }
+
+  .app-icon {
+    font-size: 40px;
+  }
+
+  .app-name {
+    font-size: 12px;
+  }
+}

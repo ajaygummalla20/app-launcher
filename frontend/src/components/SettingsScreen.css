@@ -1,0 +1,305 @@
+.settings-screen {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.back-button {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.settings-title {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.settings-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.add-section {
+  margin-bottom: 30px;
+}
+
+.add-app-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  width: 100%;
+}
+
+.add-app-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.add-form {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.add-form h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: white;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.form-group input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.path-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.path-input-group input {
+  flex: 1;
+}
+
+.browse-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.browse-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.save-btn,
+.cancel-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-btn {
+  background: rgba(76, 175, 80, 0.8);
+  color: white;
+  border: 2px solid rgba(76, 175, 80, 1);
+}
+
+.save-btn:hover {
+  background: rgba(76, 175, 80, 1);
+  transform: scale(1.02);
+}
+
+.cancel-btn {
+  background: rgba(244, 67, 54, 0.8);
+  color: white;
+  border: 2px solid rgba(244, 67, 54, 1);
+}
+
+.cancel-btn:hover {
+  background: rgba(244, 67, 54, 1);
+  transform: scale(1.02);
+}
+
+.apps-list {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.apps-list h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.no-apps {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+}
+
+.apps-table {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.app-row {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.app-row:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(5px);
+}
+
+.app-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.app-icon-small {
+  font-size: 32px;
+}
+
+.app-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.app-details strong {
+  color: white;
+  font-size: 16px;
+}
+
+.app-details small {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.app-details .param {
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+.remove-btn {
+  background: rgba(244, 67, 54, 0.8);
+  color: white;
+  border: 2px solid rgba(244, 67, 54, 1);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.remove-btn:hover {
+  background: rgba(244, 67, 54, 1);
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .settings-screen {
+    padding: 15px;
+  }
+
+  .settings-title {
+    font-size: 24px;
+  }
+
+  .add-form,
+  .apps-list {
+    padding: 20px;
+  }
+
+  .app-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .remove-btn {
+    width: 100%;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .path-input-group {
+    flex-direction: column;
+  }
+}
